@@ -1,0 +1,9 @@
+streamlit
+openai
+python-dotenv
+SpeechRecognition
+pyttsx3
+opencv-python
+pillow
+requests
+pypdf
